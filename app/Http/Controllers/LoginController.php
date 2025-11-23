@@ -23,6 +23,6 @@ class LoginController extends Controller
             return back()->with('mensaje', 'Credenciales Incorrectas');
         }
 
-        return redirect()->route('post.indexdashboard', auth()->user()->username);
+        return redirect()->route('posts.index', auth()->user()->username);
     }
 }

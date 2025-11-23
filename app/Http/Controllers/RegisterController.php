@@ -48,7 +48,7 @@ class RegisterController extends Controller
         Auth::attempt($request->only('email', 'password'));//Facade
 
         //Redireccionar al usuario
-        return redirect()->route('post.index');
+        return redirect()->route('posts.index', auth()->user()->username);
 
     }
 

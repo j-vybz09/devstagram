@@ -71,7 +71,7 @@
                     @if ($post->comentarios->count())
                         @foreach ($post->comentarios as $comentario)
                             <div class="p-5 border-gray-300 border-b">
-                                <a class="font-bold" href="{{ route('post.indexdashboard', $comentario->user) }}">{{$comentario->user->username}}</a>
+                                <a class="font-bold" href="{{ route('posts.index', $comentario->user) }}">{{$comentario->user->username}}</a>
                                 <p>{{ $comentario->comentario }}</p>
                                 <p class="text-sm text-gray-500">{{ $comentario->created_at->diffForHumans() }}</p>
                             </div>

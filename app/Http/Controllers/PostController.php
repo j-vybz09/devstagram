@@ -64,7 +64,7 @@ class PostController extends Controller
             'user_id' => auth()->user()->id
         ]);
 
-        return redirect()->route('post.indexdashboard', auth()->user()->username);
+        return redirect()->route('posts.index', auth()->user()->username);
     }
 
     public function show(User $user, Post $post){
@@ -86,7 +86,7 @@ class PostController extends Controller
             File::delete($imagen_path);
         }
 
-        return redirect()->route('post.indexdashboard', auth()->user()->username);
+        return redirect()->route('posts.index', auth()->user()->username);
     }
 
 }

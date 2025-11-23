@@ -25,7 +25,7 @@
                             Crear
                         </a>
 
-                        <a class=" font-bold text-gray-600" href="{{ route('post.indexdashboard', auth()->user()->username) }}">
+                        <a class=" font-bold text-gray-600" href="{{ route('posts.index', auth()->user()->username) }}">
                             Hola: <span class=" font-normal">{{ Auth::user()->username }}</span>
                         </a>
                         <form method="POST" action="{{ route('logout') }}">

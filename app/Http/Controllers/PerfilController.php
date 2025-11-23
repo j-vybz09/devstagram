@@ -59,7 +59,7 @@ class PerfilController extends Controller
         $usuario->save();
 
         //Redireccionar al usuario
-        return redirect()->route('post.indexdashboard', $usuario->username);
+        return redirect()->route('posts.index', $usuario->username);
 
     }
 }
